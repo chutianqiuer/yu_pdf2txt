@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf2txt"
+version = "1.0.0"
+description = "PDF 转文本工具 - 支持文字型 PDF 和扫描件 OCR"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+dependencies = [
+    "PyMuPDF>=1.24.0",
+    "pytesseract>=0.3.10",
+    "Pillow>=10.0.0",
+    "requests>=2.31.0",
+    "click>=8.1.0",
+]
+
+[project.scripts]
+pdf2txt = "pdf2txt.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pdf2txt*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

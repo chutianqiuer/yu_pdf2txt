@@ -1,0 +1,107 @@
+# PDF2TXT 项目 .gitignore
+
+# Python 相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 虚拟环境
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE 和编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# 测试和缓存
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.cache
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+dmypy.json
+
+# 项目特定临时文件
+*.pdf                 # 测试生成的临时 PDF（避免提交大量测试文件）
+*.txt
+*.md
+*.log
+
+# 输出目录（用户生成的转换结果）
+output/
+outputs/
+*.tar.gz
+*.zip
+
+# OCR 和临时文件
+temp/
+tmp/
+*.png
+*.jpg
+*.jpeg
+
+# 打包和安装相关
+*.pyc
+*.pyo
+*.pyd
+
+# 文档生成
+docs/_build/
+site/
+
+# 其他
+*.bak
+*.backup
+
+# 本地配置文件（如果有）
+config.ini
+settings.py
+secrets.py
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# 开发过程中可能产生的日志
+*.log
+logs/
